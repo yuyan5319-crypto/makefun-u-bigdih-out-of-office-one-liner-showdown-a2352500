@@ -6,7 +6,7 @@ A program that writes one short out-of-office line to `/output/entry.txt`.
 
 > Out of office until Monday — I'm recharging somewhere sunny with no Wi-Fi and even less guilt.
 
-One sentence, 91 characters. Warm, a little dry, and specific enough to
+One sentence, 94 characters. Warm, a little dry, and specific enough to
 belong to someone who has genuinely switched off — no Wi-Fi, no meetings,
 no guilt.
 
